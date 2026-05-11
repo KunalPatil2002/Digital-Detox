@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Reboot</string>
+    <string name="accessibility_service_description">This service is required to block apps during focus sessions.</string>
+    <string name="default_web_client_id">221761757598-l9dl5s3os4ubo3pnckqbipsvk6b0qoh7.apps.googleusercontent.com</string>
+</resources>

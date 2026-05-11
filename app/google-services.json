@@ -1,0 +1,56 @@
+{
+  "project_info": {
+    "project_number": "221761757598",
+    "firebase_url": "https://reboot-a4c2e-default-rtdb.firebaseio.com",
+    "project_id": "reboot-a4c2e",
+    "storage_bucket": "reboot-a4c2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221761757598:android:f5cc3817ab177c8d6e368f",
+        "android_client_info": {
+          "package_name": "com.example.reboost"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221761757598-7478bvgr2h5lj265ec65jc452gpehtsk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reboost",
+            "certificate_hash": "4826bca7c23f2a92849ea1c2ef0a013e79798bb7"
+          }
+        },
+        {
+          "client_id": "221761757598-9cr6r2hcvmsvlvdg9srnnelr1b4uligm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reboost",
+            "certificate_hash": "ab4726881477341f90a076d2dfb50984524fc2c4"
+          }
+        },
+        {
+          "client_id": "221761757598-l9dl5s3os4ubo3pnckqbipsvk6b0qoh7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQyjeYa7Z61zHYOlk0ugJjQeH--bPAz64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221761757598-e46v46d7jpu48eg0rfiep97gu7t3vbgl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

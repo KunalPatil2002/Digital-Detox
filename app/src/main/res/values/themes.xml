@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ================= MAIN APP THEME ================= -->
+    <style name="Theme.Reboost" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- ✅ REMOVE PURPLE STATUS BAR -->
+        <item name="android:statusBarColor">@android:color/black</item>
+
+        <!-- Optional: navigation bar color -->
+        <item name="android:navigationBarColor">@android:color/black</item>
+
+    </style>
+
+
+    <!-- ================= FULL SCREEN THEME ================= -->
+    <style name="Theme.Reboost.FullScreen" parent="Theme.Reboost">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+
+    <!-- ================= SPLASH SCREEN THEME ================= -->
+    <!-- Used only for SplashActivity -->
+    <style name="Theme.Reboost.Splash"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Transparent status bar (modern look) -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <!-- Fullscreen splash -->
+        <item name="android:windowFullscreen">true</item>
+
+        <!-- Prevent white flash between activities -->
+        <item name="android:windowDisablePreview">true</item>
+
+    </style>
+
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvProfileTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Profile"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"/>
+
+    <ImageView
+        android:id="@+id/ivUserIcon"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/tvProfileTitle"
+        android:layout_centerHorizontal="true"
+        android:src="@drawable/reboot_icon"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/labelName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ivUserIcon"
+        android:text="Display Name"
+        android:textColor="#B3B3B3"
+        android:textSize="14sp"/>
+
+    <EditText
+        android:id="@+id/etUserName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/labelName"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/edittext_bg"
+        android:hint="Your Name"
+        android:padding="12dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#666666"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/labelEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etUserName"
+        android:text="Email Address"
+        android:textColor="#B3B3B3"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/tvUserEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/labelEmail"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/edittext_bg"
+        android:padding="12dp"
+        android:text="user@example.com"
+        android:textColor="#888888"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- 🔥 MONITOR CHILD BUTTON (Hidden by default) -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMonitorChild"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvUserEmail"
+        android:background="@drawable/btn_focus_bg"
+        android:text="Monitor Child Dashboard"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvFocusingSince"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnMonitorChild"
+        android:layout_centerHorizontal="true"
+        android:text="Focusing Since Oct, 2024"
+        android:textColor="#00A614"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        android:layout_marginBottom="40dp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSaveProfile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvFocusingSince"
+        android:background="@drawable/btn_signin_bg"
+        android:backgroundTint="@null"
+        android:text="Save Changes"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/edittext_bg"
+        android:text="Log Out"
+        android:textColor="#FF4444"
+        android:textStyle="bold" />
+
+</RelativeLayout>
